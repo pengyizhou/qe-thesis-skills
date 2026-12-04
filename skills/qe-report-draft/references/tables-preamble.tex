@@ -1,0 +1,21 @@
+% tables-preamble.tex -- put these lines in the preamble of the thesis (after the template's own packages).
+% If the template already loads xcolor, replace the xcolor line by \usepackage{colortbl}.
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{threeparttable}
+\usepackage[table]{xcolor}
+% font size of the dense tables; change here to resize all of them
+\newcommand{\tablefont}{\fontsize{9}{11}\selectfont}
+% L{f}: left-aligned paragraph column that takes the fraction f of the text width
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{\dimexpr #1\textwidth-2\tabcolsep\relax}}
+% example: colours and highlight macros for one table, taken from its mock-up; rename or delete as needed
+\definecolor{tabblue}{HTML}{2563EB}
+\definecolor{tabpurple}{HTML}{7C3AED}
+\definecolor{taborange}{HTML}{C2410C}
+\definecolor{tabgray}{HTML}{6B7280}
+\definecolor{tabtagbg}{rgb}{0.937,0.965,1.0}
+\definecolor{tabheadbg}{rgb}{0.961,0.953,1.0}
+\definecolor{tabfillerbg}{rgb}{1.0,0.969,0.929}
+\newcommand{\tabtag}[1]{\textcolor{tabblue}{\textbf{#1}}}
+\newcommand{\tabhead}[1]{\textcolor{tabpurple}{\textbf{#1}}}
+\newcommand{\tabfiller}[1]{\textcolor{taborange}{\textbf{#1}}}
